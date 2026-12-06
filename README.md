@@ -267,8 +267,6 @@ Potential areas for further development include:
 
 **Project Name:** Relievo  
 **Category:** AI for Social Good / Disaster Management  
-**Hackathon:** Nexconn Build Challenge 2026  
-**Theme:** Humanitarian & Social Good
 
 **Repository:** https://github.com/SriHasa26/Relievo.1
 
